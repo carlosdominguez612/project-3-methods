@@ -82,7 +82,7 @@ Notice that there are three global constants `AGILE`, `WATERFALL` and `EITHER`. 
 
 Use your `agileOrWaterfall` method in your program to suggest which methodology to use.
 
-Your main method should do all of the asking questions and printing the result.
+Your main method should do all the asking questions and printing the result.
 Your agileOrWaterfall method should be given the relevant data, and do the processing,
 deciding, and returning the result.
 
@@ -130,7 +130,7 @@ How does that affect the number of weeks needed?
 Then, you think, what if your friend decides they want to train for a
 10 mile race? Or a 100 mile race?
 
-What if you friend starts with the ability to run 5 miles?
+What if your friend starts with the ability to run 5 miles?
 
 Write a method that takes 3 arguments:
  - the current distance your friend can run,
