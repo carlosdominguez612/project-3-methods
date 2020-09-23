@@ -57,7 +57,7 @@ public class Question_1_MPGTest {
             fail("Make sure the mpg method is static. The method header should start public static... ");
         }
         catch (Exception e) {
-            fail("Check that the mpg method takes two double arguments, the miles driven, and gas used, in that order.");
+            fail("Check that the mpg method takes two double parameters, the miles driven, and gas used, in that order.");
         }
 
     }

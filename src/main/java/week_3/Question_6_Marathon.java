@@ -28,7 +28,7 @@ import static input.InputUtils.doubleInput;
 
  What if your friend starts with the ability to run 5 miles?
 
- Write a method that takes 3 arguments:
+ Write a method that takes 3 parameters:
    - the current distance your friend can run,
    - the target distance
    - the percent increase. This should be expressed as 5 for 5%, 10 for 10%.
@@ -59,8 +59,8 @@ public class Question_6_Marathon {
 
    
     // TODO write a public static method called trainingSchedule
-    // It will take 3 double arguments: currentDistance, targetDistance, and percentIncrease
-    // Ensure that you use three double arguments, in this order.
+    // It will take 3 double parameters: currentDistance, targetDistance, and percentIncrease
+    // Ensure that you use three double parameters, in this order.
     //
     // The method will print a table of weeks and distances.
     // The final row should be a distance greater or equal to the target distance.

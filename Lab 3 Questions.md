@@ -8,7 +8,7 @@
  Write a program to calculate the MPG for a car journey.
  (MPG = Miles per gallon, calculate by dividing number of miles, by number of gallons of gas used).
 
- Write a method called mpg that has two arguments, in the following order:
+ Write a method called mpg that has two parameters, in the following order:
  - a double to represent the number of miles driven, and
  - a double to represent the number of gallons of gas used on a car journey
  And returns a double value, representing the MPG for the journey.
@@ -20,18 +20,18 @@
  
  
 Make sure you use the name `mpg` for your method, since the test expects to find a method with that name.
-The method takes two arguments, miles driven and gas used, in that order.
+The method takes two parameters, miles driven and gas used, in that order.
 
 
 ### Question 2 Do You Need A Hat?
 
 You have a client who likes to wear a hat when the temperature is at or below 40F.
-Write a method called doYouNeedAHat which takes one argument, the current temperature in Fahrenheit, as a double.
+Write a method called doYouNeedAHat which takes one parameter, the current temperature in Fahrenheit, as a double.
 
 This method will return true if the temperature is at or below 40F.
 This method will return false if the temperature is above 40F.
 
-As before, make sure you use the name `doYouNeedAHat` for your method, and make sure you use the correct argument and return type.
+As before, make sure you use the name `doYouNeedAHat` for your method, and make sure you use the correct parameter, and return type.
 
 
 ### Question 3 Bus Fares 
@@ -39,7 +39,7 @@ As before, make sure you use the name `doYouNeedAHat` for your method, and make 
 Write a program that calculates the total amount spent on bus fares.
 
 Create a new public static method called `fareTotal`
-The fareTotal method takes two arguments in this order:
+The fareTotal method takes two parameters in this order:
  - regularRides, an int, for the number of regular bus rides the user made
  - rushRides, an int, for the number of rush hour bus rides the user made
     
@@ -70,8 +70,8 @@ Your program should ask the user:
 There's a `yesNoInput` method in the InputUtils library that returns boolean values from yes/no user input.
 (If the user types 'n' or 'no', the method returns false. If the user types 'y' or 'yes' the method returns true.)
 
-Write a method called agileOrWaterfall, which takes this data as integer and boolean arguments.
-**The arguments should be provided in the order given above**.
+Write a method called agileOrWaterfall, which takes this data as integer and boolean parameters.
+**The parameters should be provided in the order given above**.
 `agileOrWaterfall` will return a String, a suggestion on whether Agile, or Waterfall, or either, may be best.
 
 To decide, check how many factors are in favor of Agile. If there are 4 or more factors in favor of Agile, then return `AGILE`.
@@ -95,7 +95,7 @@ You will create a method that can convert an array of Strings to uppercase or lo
 As with all lab questions, you should COMMENT YOUR CODE. As well as the tests, the instructor will also read your comments
 to verify that you understand and can describe the code you've written.
  
-In this program, write a public static method called convertArrayCase that takes two argument, 
+In this program, write a public static method called convertArrayCase that takes two parameters, 
 a String[] array and a boolean toUpperCase
 
 When the method is called,
@@ -132,7 +132,7 @@ Then, you think, what if your friend decides they want to train for a
 
 What if your friend starts with the ability to run 5 miles?
 
-Write a method that takes 3 arguments:
+Write a method that takes 3 parameters:
  - the current distance your friend can run,
  - the target distance
  - the percent increase. This should be expressed as 5 for 5%, 10 for 10%.

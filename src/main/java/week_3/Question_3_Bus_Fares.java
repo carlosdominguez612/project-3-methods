@@ -21,13 +21,14 @@ public class Question_3_Bus_Fares {
         int regularFareBusRides = positiveIntInput("How many times did you ride the bus during regular hours?");
         int rushFareBusRides = positiveIntInput("How many times did you ride the bus during rush hours?");
     
-        // TODO call your new method to calculate the total amount spent on bus rides.
+        // TODO call your new method with the arguments regularFareBusRides and rushFareBusRides
+        //  to calculate the total amount spent on bus rides.
         // TODO print the total amount spent on all bus rides.
     
     }
     
     // TODO create a new public static method called fareTotal
-    // The fareTotal method takes two arguments in this order:
+    // The fareTotal method will have two parameters in this order:
     //    regularRides, an int, for the number of regular bus rides the user made
     //    rushRides, an int, for the number of rush hour bus rides the user made
     //

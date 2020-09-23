@@ -18,8 +18,8 @@ package week_3;
  (If the user types 'n' or 'no', the method returns false. If the user types 'y' or 'yes' the method returns true.)
  
  Write a method called agileOrWaterfall,
- which takes this data as integer and boolean arguments.
- **The arguments should be provided in the order given above**.
+ which takes this data as integer and boolean parameters.
+ **The parameters should be provided in the order given above**.
  `agileOrWaterfall` will return a String, a suggestion on whether Agile, or Waterfall, or either, may be is best.
  
  To decide, check how many factors are in favor of Agile. If there are 4 or more factors in favor of Agile, then return `AGILE`.
@@ -46,14 +46,14 @@ public class Question_4_Agile_Or_Waterfall {
     public static void main(String[] args) {
         
         // TODO Ask user the 6 questions
-        // TODO Call your agileOrWaterfall method
+        // TODO Call your agileOrWaterfall method, passing it the data obtained from the user as arguments
         // TODO Use the suggestion agileOrWaterfall returns to print a message for the user.
 
     }
     
     
     // TODO write a public static agileOrWaterfall method. It should have this name, and take
-    // the 6 arguments needed, in the same order given in the description.
+    // the 6 parameters needed, in the same order given in the description.
     
     // TODO this function should return a String - one of the three Strings AGILE, WATERFALL or EITHER.
     // For example, if your method determines that Agile is best, write a statement like

@@ -34,7 +34,7 @@ public class Question_3_Bus_FaresTest {
             // 4 regular fares at $2 each = $8. 7 rush hour fares at $2.50 each = $17.50. Total $25.50
             assertEquals("When called with 4 regular fares and 7 rush hour fares, your method should return 25.50. \n" +
                     "4 regular fares at $2 each = $8. 7 rush hour fares at $2.50 each = $17.50. Total $25.50\n" +
-                    "The argument for regular fares is first, followed by the argument for rush hour fares\n" +
+                    "The parameter for regular fares is first, followed by the parameter for rush hour fares\n" +
                     "Check that your math is correct.\n",
                     25.50, fareTotal, 0);
             

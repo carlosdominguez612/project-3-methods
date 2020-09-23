@@ -29,7 +29,9 @@ public class Question_5_Change_Array_Case {
     
     
     
-//     TODO write a public static method called convertArrayCase that takes two argument, a String[] array and a boolean toUpperCase
+//     TODO write a public static method called convertArrayCase that takes two parameters,
+//      a String[] array and a boolean toUpperCase
+
 //     If the boolean is true, convert the array to uppercase.
 //     If the boolean is false, convert the array to lowercase.
 //

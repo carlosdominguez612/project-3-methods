@@ -5,7 +5,7 @@ package week_3;
  Write a program to calculate the MPG for a car journey.
  (MPG = Miles per gallon, calculate by dividing number of miles, by number of gallons of gas used).
 
- Write a method called mpg that has two arguments, in the following order:
+ Write a method called mpg that has two parameters, in the following order:
  - a double to represent the number of miles driven, and
  - a double to represent the number of gallons of gas used on a car journey
  And returns a double value, representing the MPG for the journey.
