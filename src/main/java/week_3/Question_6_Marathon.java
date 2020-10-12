@@ -69,7 +69,7 @@ public class Question_6_Marathon {
     //    Example table for start 1 miles, target 20, increase 10%
     //
     //     Week   Distance
-    //      1      1.00
+    //      1      1.0
     //      2      1.10
     //      3      1.21
     //      4      1.33

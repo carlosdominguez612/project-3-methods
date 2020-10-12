@@ -128,7 +128,7 @@ by 15% every week?  Or, they may want to be more leisurely and increase by 3% ev
 How does that affect the number of weeks needed?
 
 Then, you think, what if your friend decides they want to train for a
-10 mile race? Or a 100 mile race?
+10 mile race? Or a 100-mile race?
 
 What if your friend starts with the ability to run 5 miles?
 
