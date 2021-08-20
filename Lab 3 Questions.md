@@ -53,7 +53,7 @@ The return value from the `fareTotal` method will be a double.
 Call the `fareTotal` method from main, and print out the total amount spent on bus fares.
 
 
-### Question 4 Agile or Waterfall
+### Question 4 Agile or Waterfall?
 
 Write a program that can help decide if a particular programming project
 is best solved using a Waterfall or Agile methodology.
@@ -96,7 +96,7 @@ As with all lab questions, you should COMMENT YOUR CODE. As well as the tests, t
 to verify that you understand and can describe the code you've written.
  
 In this program, write a public static method called convertArrayCase that takes two parameters, 
-a String[] array and a boolean toUpperCase
+a String[] array and a boolean toUpperCase.
 
 When the method is called,
 - If the boolean is true, convert the array to uppercase.
