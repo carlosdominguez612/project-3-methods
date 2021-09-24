@@ -46,7 +46,7 @@ public class Question_5_Change_Array_CaseTest {
 
             method.invoke(null, input, toUpper);
             
-            assertArrayEquals("Your stringToIntArray method, called with the Array '"
+            assertArrayEquals("Your convertArrayCase method, called with the Array '"
                             + Arrays.toString(input)
                             + "\n and whether to convert to uppercase = " + toUpper
                             + "\n is expected modify the original array to "
@@ -58,7 +58,7 @@ public class Question_5_Change_Array_CaseTest {
             String message = "When called with the Array '" + Arrays.toString(input) + "' your method threw a " + ie.getTargetException().getClass().toString() + ", " + ie.getTargetException().getMessage();
             fail(message);
         } catch (ClassCastException e) {
-            fail("Is your method returning the correct type of data? It should r.");
+            fail("Is your method returning something? The return type should be void. When you modify the array within the method, the main method will know it's changed..");
         } catch (Exception e) {
             fail("This exception was thrown: " + e.getMessage());
         }
