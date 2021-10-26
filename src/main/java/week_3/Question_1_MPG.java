@@ -19,7 +19,7 @@ package week_3;
 
 public class Question_1_MPG {
 
-    // You don't need to modify this method.
+
     public static void main(String[] args) {
         
         // TODO Ask user for number of miles, as a double
@@ -34,7 +34,7 @@ public class Question_1_MPG {
     // This method will calculate and return the miles-per-gallon for a trip,
     // based on the miles driven and the gallons of gas used.
     // Your method should be public and static.
-    // A public method declaration begins with the word public, for example in the calculate() method above.
+    // A public method declaration begins with the word public,
     // The method needs to be public so the test can find it.
 
     // Make sure you use the name mpg since the test expects to find a method with that exact name.
@@ -44,6 +44,8 @@ public class Question_1_MPG {
     // The mpg method should calculate and return the MPG for this journey.
 
     // The mpg method should use the two parameters (miles driven, and gas used) to calculate the miles-per-gallon.
-    // The mpg method should not ask for any user input - get the user input in the calculate
+    // The mpg method should not ask for any user input - get the user input in main
+    // The mpg method should not print anything. The method should return the miles per gallon to main,
+    // and the main method will print the result to the user.
 
 }

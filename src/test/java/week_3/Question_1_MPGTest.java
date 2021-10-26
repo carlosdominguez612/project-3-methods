@@ -8,6 +8,8 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
 import static test_utils.MethodUtil.*;
+import static test_utils.PrintUtils.catchStandardOut;
+import static test_utils.PrintUtils.resetStandardOut;
 
 public class Question_1_MPGTest {
     
@@ -18,7 +20,29 @@ public class Question_1_MPGTest {
         // This will fail the test if the method is not found
         Method mpg = findMethod("week_3.Question_1_MPG", "mpg", new Class[]{double.class, double.class});
     }
-    
+
+
+    @Test(timeout = 3000)
+    public void mpgMethodDoesNotPrint() {
+
+        try {
+            Method mpg = findMethod("week_3.Question_1_MPG", "mpg", new Class[]{double.class, double.class});
+            catchStandardOut();
+            mpg.invoke(null, 300, 4.1);
+            String itemsPrinted = resetStandardOut();
+            assertTrue("Don't print the result (or anything else) in the mpg method. Return the miles per gallon to main. " +
+                    "\nThe main method should print the result to the user.", itemsPrinted.isEmpty());
+        }
+        catch (NullPointerException e) {
+            fail("Make sure the mpg method is static. The method header should start public static... ");
+        }
+        catch (Exception e) {
+            fail("Check that the mpg method takes two double parameters, the miles driven, and gas used, in that order.");
+        }
+    }
+
+
+
     @Test(timeout=3000)
     public void testMPGCalculations() {
 
