@@ -14,8 +14,6 @@ import static input.InputUtils.*;
 
 public class Question_3_Bus_Fares {
 
-
-    // You don't need to modify the main method
     public static void main(String[] args) {
     
         int regularFareBusRides = positiveIntInput("How many times did you ride the bus during regular hours?");
@@ -37,6 +35,9 @@ public class Question_3_Bus_Fares {
     //
     // The fareTotal method will return the total amount spent on bus rides
     // The return value from the fareTotal method will be a double.
+
+    // The fareTotal method should not print anything.
+
     
 
 }
