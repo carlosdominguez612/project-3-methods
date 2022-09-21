@@ -30,6 +30,7 @@ public class Question_2_Wear_A_Hat {
     // doYouNeedAHat should return a boolean.
     // If the temperature is at or below 40F, return true.
     // If the temperature is above 40F, return false.
+    // Don't print anything in your doYouNeedAHat method.
 
 
 }

@@ -7,6 +7,8 @@ import java.lang.reflect.Method;
 
 import static org.junit.Assert.*;
 import static test_utils.MethodUtil.findMethod;
+import static test_utils.PrintUtils.catchStandardOut;
+import static test_utils.PrintUtils.resetStandardOut;
 
 public class Question_2_Wear_A_HatTest {
     
@@ -36,6 +38,19 @@ public class Question_2_Wear_A_HatTest {
         findAndInvokeHatMethod(-10, true);
     }
 
+
+    @Test(timeout = 3000)
+    public void hatMethodDoesNotPrint() {
+
+        catchStandardOut();
+        // call method with both possible parameters.
+        findAndInvokeHatMethod(100, false);
+        findAndInvokeHatMethod(0, true);
+        String output = resetStandardOut();
+        assertTrue("Don't print the result (or anything else) in the doYouNeedAHat method. Return the boolean value to main. " +
+                "\nThe main method should print the result to the user.", output.isEmpty());
+
+    }
 
     private void findAndInvokeHatMethod(double tempIn, boolean expectedOut) {
 
