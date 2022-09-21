@@ -55,7 +55,7 @@ public class Question_4_Agile_Or_Waterfall {
     // TODO write a public static agileOrWaterfall method. It should have this name, and take
     // the 6 parameters needed, in the same order given in the description.
     
-    // TODO this function should return a String - one of the three Strings AGILE, WATERFALL or EITHER.
+    // TODO this method should return a String - one of the three Strings AGILE, WATERFALL or EITHER.
     // For example, if your method determines that Agile is best, write a statement like
     //      return AGILE;  // return the value in the AGILE constant
 
