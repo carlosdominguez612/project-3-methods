@@ -1,5 +1,7 @@
 package week_3;
 
+import java.util.Arrays;
+
 /**
 
  Write a program that can convert arrays to uppercase or lowercase.
@@ -14,17 +16,22 @@ package week_3;
 public class Question_5_Change_Array_Case {
 
     public static void main(String[] args) {
-        
-        // You can call your new convertArrayCase() method with these example arrays.
 
-        String[] test1 = { "lower", "upper", "MiXeD" };
-        String[] test2 = { "a", "b", "c", "d" };
-        String[] test3 = { "A", "B", "C", "D" };
-        String[] test4 = { "1234", "@#$%", "\n", "----" };  // Not characters with upper or lower cases
+        // TODO call your new convertArrayCase with these example arrays and print the modified array to check it works.
+        //  For example, you might write some statements like these, and try the other arrays too.
+        //
+        //        convertArrayCase(test1, true);
+        //        System.out.println(Arrays.toString(test1));   // expect to print { "LOWER", "UPPER", "MIXED" }
+        //
+        //        convertArrayCase(test1, false);
+        //        System.out.println(Arrays.toString(test1));  // { "lower", "upper", "mixed" }
 
         // You don't need any user input in this program.
-        
-        // TODO call your new convertArrayCase with these example arrays and print the modified array to check it works.
+
+        String[] test1 = { "lower", "UPPER", "MiXeD" };
+        String[] test2 = { "a", "b", "c", "d" };
+        String[] test3 = { "A", "B", "C", "D" };
+
     }
     
     
