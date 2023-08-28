@@ -4,36 +4,30 @@
       "question" : 1,
       "java_file": "Question_1_MPG",
       "test_files": ["week_3.Question_1_MPGTest"],
-      "points": 2
+      "points": 3
     },
     {
       "question" : 2,
       "java_file": "Question_2_Wear_A_Hat",
       "test_files": ["week_3.Question_2_Wear_A_HatTest"],
-      "points": 2
+      "points": 3
     },
     {
       "question" : 3,
       "java_file": "Question_3_Bus_Fares",
       "test_files": ["week_3.Question_3_Bus_FaresTest"],
-      "points": 3
+      "points": 4
     },
     {
       "question" : 4,
       "java_file": "Question_4_Agile_Or_Waterfall",
       "test_files": ["week_3.Question_4_Agile_Or_WaterfallTest"],
-      "points": 4
+      "points": 5
     },
     {
       "question" : 5,
-      "java_file": "Question_5_Change_Array_Case",
+      "java_file": "Question_5_Array_Contains_String",
       "test_files": ["week_3.Question_5_Change_Array_CaseTest"],
-      "points": 4
-    },
-    {
-      "question" : 6,
-      "java_file": "Question_6_Marathon",
-      "test_files": ["week_3.Question_6_MarathonTest"],
       "points": 5
     }
   ]

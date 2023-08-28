@@ -87,60 +87,22 @@ Your agileOrWaterfall method should be given the relevant data, and do the proce
 deciding, and returning the result.
 
  
-### Question 5 Change Array Case 
+### Question 5 Does Array Contain a String? 
 
-Write a program that can convert arrays to all uppercase or lowercase.
-You will create a method that can convert an array of Strings to uppercase or lowercase.
- 
-As with all lab questions, you should COMMENT YOUR CODE. As well as the tests, the instructor will also read your comments
-to verify that you understand and can describe the code you've written.
- 
-In this program, write a public static method called convertArrayCase that takes two parameters, 
-a String[] array and a boolean toUpperCase.
+Write a method that can decide if a String array contains a String literal.
 
-When the method is called,
-- If the boolean is true, convert the array to uppercase.
-- If the boolean is false, convert the array to lowercase.
-     
-Modify the original array in the method.
-     
-Your method's return type should be void. Modify the array in the method.
-Why don't you need to return anything?
+For example, given this array,
 
-Call your new method from main with the example arrays, and print out the modified array to ensure your program is working. 
-  
-### Question 6 Marathon
-      
-You have a friend who wants to run a marathon race, which is 26.2 miles.
-Currently, your friend can run exactly 1 mile.  Your friend's plan is to
-try to run 10% further every week, until they can run the entire
-marathon distance.
+`String[] animals = { "cat", "bird", "fish" };`
 
-So in the first week of training, they will run 1 mile;  
-in the second week 1.1 miles,  
-int the third week 1.21 miles...  
+Your program should be able to tell that this array contains "cat" and that it does not contain "zebra".
+This array also does not contain "CAT" or "cAt" since these are different Strings to "cat"
 
-You would like to write a program to print out their training schedule.
+Write a public static method called `doesArrayContainString` that takes two parameters,
+a String[] array and a String to search for.
 
-But, what if your friend thinks this schedule is too slow? Or too fast?
-Your friend can get to the marathon distance sooner by increasing their distance
-by 15% every week?  Or, they may want to be more leisurely and increase by 3% every week.
-How does that affect the number of weeks needed?
+Your method should return a boolean value (not a Boolean).
 
-Then, you think, what if your friend decides they want to train for a
-10 mile race? Or a 100-mile race?
-
-What if your friend starts with the ability to run 5 miles?
-
-Write a method that takes 3 parameters:
- - the current distance your friend can run,
- - the target distance
- - the percent increase. This should be expressed as 5 for 5%, 10 for 10%.
-
-In your method, use a loop to calculate the distance they need to run every
-week until they can run the target distance.
-
-The method should print the weekly distance data as a table.
-Use string formatting to display the weekly distances to 2 decimal places.
-
-The method should return the number of weeks it will take, as an integer.
+If the String array is null or empty, return false.
+If the String[] array contains the exact search String, return true.
+If the String[] array does not contain the exact search String, return false.

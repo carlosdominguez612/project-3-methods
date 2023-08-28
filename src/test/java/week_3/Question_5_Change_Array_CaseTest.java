@@ -12,53 +12,69 @@ import static test_utils.MethodUtil.findMethod;
 public class Question_5_Change_Array_CaseTest {
 
     @Test(timeout = 3000)
-    public void convertArrayCaseMethodDeclared() {
-        Method convertMethod = findMethod("week_3.Question_5_Change_Array_Case", "convertArrayCase", new Class[]{String[].class, boolean.class});
-        assertEquals("Your convertArrayCase method should return void.", Void.TYPE, convertMethod.getReturnType());
-        
+    public void doesArrayContainStringMethodDeclared() {
+        Method convertMethod = findMethod("week_3.Question_5_Array_Contains_String", "doesArrayContainString", new Class[]{String[].class, String.class});
+        assertEquals("Your doesArrayContainString method should return boolean.", boolean.class, convertMethod.getReturnType());
     }
 
     @Test(timeout=3000)
-    public void testConvertToUppercase() {
-        invokeConvertArrayCase(new String[]{ "a", "b", "c"}, true, new String[]{ "A", "B", "C"});
-        invokeConvertArrayCase(new String[]{ "a", "B", "c"}, true, new String[]{ "A", "B", "C"});
-        invokeConvertArrayCase(new String[]{ "A", "B", "C", "5"}, true, new String[]{ "A", "B", "C", "5"});
-        invokeConvertArrayCase(new String[]{ "Pizza", "PIZZA", "taCos", "ChEEse"}, true, new String[]{ "PIZZA", "PIZZA", "TACOS", "CHEESE"});
-        invokeConvertArrayCase(new String[]{ "5", "E", "%", "G", "\t", "g"}, true, new String[]{ "5", "E", "%", "G", "\t", "G"});
+    public void testDoesArrayContainString() {
+        invokeDoesArrayContainString(new String[]{"a", "b", "c"}, "a", true);
+        invokeDoesArrayContainString(new String[]{"a", "a", "c"}, "a", true);
+        invokeDoesArrayContainString(new String[]{"a", "B", "c"}, "B", true);
+        invokeDoesArrayContainString(new String[]{"Pizza", "taco", "sushi", "omelette"}, "Pizza", true);
+        invokeDoesArrayContainString(new String[]{"Pizza", "taco", "sushi", "omelette"}, "taco", true);
+        invokeDoesArrayContainString(new String[]{"Pizza", "taco", "sushi", "omelette"}, "sushi", true);
+        invokeDoesArrayContainString(new String[]{"Pizza", "taco", "sushi", "omelette"}, "omelette", true);
     }
 
 
     @Test(timeout=3000)
-    public void testConvertToLowercase() {
-        invokeConvertArrayCase(new String[]{ "a", "b", "c"}, false, new String[]{ "a", "b", "c"});
-        invokeConvertArrayCase(new String[]{ "a", "B", "c"}, false, new String[]{ "a", "b", "c"});
-        invokeConvertArrayCase(new String[]{ "A", "B", "C", "5"}, false, new String[]{ "a", "b", "c", "5"});
-        invokeConvertArrayCase(new String[]{ "Pizza", "PIZZA", "taCos", "ChEEse"}, false, new String[]{ "pizza", "pizza", "tacos", "cheese"});
-        invokeConvertArrayCase(new String[]{ "5", "E", "%", "G", "\t", "g"}, false, new String[]{ "5", "e", "%", "g", "\t", "g"});
+    public void testDoesArrayNOTContainString() {
+        invokeDoesArrayContainString(new String[]{"a", "b", "c"}, "A", false);
+        invokeDoesArrayContainString(new String[]{"a", "B", "c"}, "b", false);
+        invokeDoesArrayContainString(new String[]{"Pizza", "taco", "sushi", "omelette"}, "burrito", false);
+        invokeDoesArrayContainString(new String[]{"Pizza", "taco", "sushi", "omelette"}, "SUSHI", false);
+        invokeDoesArrayContainString(new String[]{ }, "omelette", false);
+        invokeDoesArrayContainString(new String[]{ }, "pizza", false);
+        invokeDoesArrayContainString(new String[]{ }, "sushi", false);
     }
 
-    
-    private void invokeConvertArrayCase(String[] input, boolean toUpper, String[] expectedOut) {
+    @Test(timeout = 3000)
+    public void testNullArrayDoesNotContainAnyStrings(){
+        invokeDoesArrayContainString(null, "sushi", false);
+        invokeDoesArrayContainString(null, "", false);
+        invokeDoesArrayContainString(null, "a", false);
+    }
 
-        Method method = findMethod("week_3.Question_5_Change_Array_Case", "convertArrayCase", new Class[]{String[].class, boolean.class});
+    @Test(timeout = 3000)
+    public void testDoesArrayContainEmptyString(){
+        invokeDoesArrayContainString(new String[]{"a", "b", "c"}, "", false);
+        invokeDoesArrayContainString(new String[]{"a", "", "c"}, "", true);
+    }
+
+
+    private void invokeDoesArrayContainString(String[] inputArray, String search, boolean expectedOut) {
+
+        Method method = findMethod("week_3.Question_5_Array_Contains_String", "doesArrayContainString", new Class[]{String[].class, String.class});
 
         try {
 
-            method.invoke(null, input, toUpper);
+            Object returnValue = method.invoke(null, inputArray, search);
+            boolean booleanReturn = (boolean) returnValue;
+
             
-            assertArrayEquals("Your convertArrayCase method, called with the Array '"
-                            + Arrays.toString(input)
-                            + "\n and whether to convert to uppercase = " + toUpper
-                            + "\n is expected modify the original array to "
-                            + Arrays.toString(expectedOut)
-                            + ".\n",
-                    expectedOut, input);
+            assertEquals("Your doesArrayContainString method, called with the Array '"
+                            + Arrays.toString(inputArray)
+                            + "\n and the search string " + search
+                            + "\n is expected to return " + booleanReturn,
+                    expectedOut, booleanReturn);
 
         } catch (InvocationTargetException ie) {
-            String message = "When called with the Array '" + Arrays.toString(input) + "' your method threw a " + ie.getTargetException().getClass().toString() + ", " + ie.getTargetException().getMessage();
+            String message = "When called with the Array '" + Arrays.toString(inputArray) + "' your method threw a " + ie.getTargetException().getClass().toString() + ", " + ie.getTargetException().getMessage();
             fail(message);
         } catch (ClassCastException e) {
-            fail("Is your method returning something? The return type should be void. When you modify the array within the method, the main method will know it's changed..");
+            fail("Is your method returning something? The return type should be boolean (lowercase b), not Boolean (uppercase B).");
         } catch (Exception e) {
             fail("This exception was thrown: " + e.getMessage());
         }
