@@ -19,18 +19,31 @@ public class Question_2_Wear_A_Hat {
         
         double todayTemperature = doubleInput("Enter today's temperature, in fahrenheit.");
 
-        // TODO Call your new doYouNeedAHat method with todayTemperature as the argument.
-        // TODO Use the return value from doYouNeedAHat to print a message to the user, telling them if they need a hat or not.
+        // Call new doYouNeedAHat method with todayTemperature as the argument.
+        boolean needHat = doYouNeedAHat(todayTemperature); // Storing return of method in new needHat variable
+        // Use the return value from doYouNeedAHat to print a message to the user, telling them if they need a hat or not.
+        if (needHat) { // if true, print this message
+            System.out.println("You need a hat!");
+        } else { // if false print this message
+            System.out.println("No hat needed :(");
+        }
 
     }
 
 
-    // TODO create a new public static doYouNeedAHat method here.
+
     // doYouNeedAHat should have one parameter, a double, representing the temperature.
     // doYouNeedAHat should return a boolean.
     // If the temperature is at or below 40F, return true.
     // If the temperature is above 40F, return false.
     // Don't print anything in your doYouNeedAHat method.
+
+    public static boolean doYouNeedAHat(double todayTemperature) {
+        if (todayTemperature <= 40){ // condition: if user input is <= 40, return true
+            return true;
+        } else { // else return false
+        return false;}
+    }
 
 
 }

@@ -1,5 +1,7 @@
 package week_3;
 
+import static input.InputUtils.doubleInput;
+
 /**
 
  Write a program to calculate the MPG for a car journey.
@@ -22,13 +24,18 @@ public class Question_1_MPG {
 
     public static void main(String[] args) {
         
-        // TODO Ask user for number of miles, as a double
-        // TODO Ask user for gallons of gas used, as a double
-        // TODO Call your new mpg method (that you'll write below) and save the returned miles-per-gallon value
-        // TODO Print the return miles-per-gallon value.
+        // Ask user for number of miles, as a double
+        double miles = doubleInput("Enter number of miles");
+        // Ask user for gallons of gas used, as a double
+        double gallonsOfGas = doubleInput("Enter gallons of gas used:");
+        // Call your new mpg method (that you'll write below) and save the returned miles-per-gallon value
+        double milesPerGallon = mpg(miles, gallonsOfGas); // call the new function that I created,
+        // store the result of the function in a new variable
+
+        // Print the return miles-per-gallon value.
+        System.out.println("The miles per gallon on this journey is " + milesPerGallon + " MPG");
 
     }
-    
     
     // TODO After the main method, create a public static method called mpg.
     // This method will calculate and return the miles-per-gallon for a trip,
@@ -47,5 +54,11 @@ public class Question_1_MPG {
     // The mpg method should not ask for any user input - get the user input in main
     // The mpg method should not print anything. The method should return the miles per gallon to main,
     // and the main method will print the result to the user.
+
+    //  return type in double, parameters are two double numbers
+    public static double mpg(double milesDriven, double gasUsed) {
+        double milesPerGallon = milesDriven / gasUsed; // divide miles by gallons of gas
+        return milesPerGallon;  // return value is the output from the method
+    }
 
 }
