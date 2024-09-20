@@ -19,13 +19,15 @@ public class Question_3_Bus_Fares {
         int regularFareBusRides = positiveIntInput("How many times did you ride the bus during regular hours?");
         int rushFareBusRides = positiveIntInput("How many times did you ride the bus during rush hours?");
     
-        // TODO call your new method with the arguments regularFareBusRides and rushFareBusRides
+        // call new method with the arguments regularFareBusRides and rushFareBusRides
         //  to calculate the total amount spent on bus rides.
-        // TODO print the total amount spent on all bus rides.
-    
+        double total = fareTotal(regularFareBusRides,rushFareBusRides); // storing the return of method in total variable
+        // print the total amount spent on all bus rides.
+        //System.out.println("You spent a total of $" + total + " on all bus fares");
+        System.out.printf("You spent a total of $%.2f on all bus fares.", total); // printing with formatting
     }
-    
-    // TODO create a new public static method called fareTotal
+
+    //  create a new public static method called fareTotal
     // The fareTotal method will have two parameters in this order:
     //    regularRides, an int, for the number of regular bus rides the user made
     //    rushRides, an int, for the number of rush hour bus rides the user made
@@ -38,7 +40,16 @@ public class Question_3_Bus_Fares {
 
     // The fareTotal method should not print anything.
 
-    
+    // method that returns a double value.
+    // gets int arguments from main method.
+    public static double fareTotal(int regularRides, int rushRides) {
+        //maths that do store regular and rush fare totals in separate variables
+        double regularTotal = 2 * regularRides;
+        double rushTotal = 2.50 * rushRides;
+
+        // returns both double variables added together
+        return regularTotal + rushTotal;
+    }
 
 }
 
