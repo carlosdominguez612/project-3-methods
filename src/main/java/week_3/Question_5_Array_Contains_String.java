@@ -20,7 +20,7 @@ public class Question_5_Array_Contains_String {
 
 //        String[] animals = { "cat", "bird", "fish" };
 
-        // TODO call your new doesArrayContainString with these example arrays and print the modified array to check it works.
+        // call your new doesArrayContainString with these example arrays and print the modified array to check it works.
         //  For example, you can uncomment these statements,
 
 //        boolean animalsContainsCat = doesArrayContainString(animals, "cat");
@@ -34,64 +34,54 @@ public class Question_5_Array_Contains_String {
 //            System.out.println("Not found in array.");
 //        }
 
-        // TODO create another example array with some example strings
-        // TODO call your new method with a String that is in your example array and print the result
-        // TODO call your new method with a String that is not in your example array and print the result
 
+
+        // Array with some example strings
         String[] cars = {"Ferrari", "BMW", "Audi", "Volkswagen", "Honda"};
 
+        // Calling doesArrayContainString with a String that is not in my example array
         boolean containsCar = doesArrayContainString(cars, "audi");
         System.out.println(containsCar); // expect this to be false, because case-sensitive. Lowercase 'a'
 
+        // Calling doesArrayContainString with a String that is in my example array
         boolean containsCar2 = doesArrayContainString(cars, "Audi");
         System.out.println(containsCar2); // expect this to be true, because it is exact match. Uppercase 'A'
 
+        // Other example array. This time with a "" in the array
         String[] tools = {"hammer", "", "nails"};
-        boolean containsTool = doesArrayContainString(tools, " "); //expect true?
-        System.out.println(containsTool);
-
-
-
-        // You don't need any user input in this program.
+        boolean containsTool = doesArrayContainString(tools, "");
+        System.out.println(containsTool); //expected true because matches
 
     }
 
-
-
-
-//    TODO write a public static method called doesArrayContainString that takes two parameters,
+//     public static method called doesArrayContainString that takes two parameters,
 //     a String[] array and a String to search for.
-//
-//     Your method should return a boolean value (not a Boolean).
-//
-//     If the String array is null or empty, return false.
-//     If the String[] array contains the exact search String, return true.
-//     If the String[] array does not contain the exact search String, return false.
+public static boolean doesArrayContainString(String[] array, String searchString) {
 
-public static boolean doesArrayContainString(String[] array, String element) {
-
-    //System.out.println(Arrays.toString(array));   // used to check array is being constructed as String.
-
+//  If the String array is null or empty, return false.
+//  Do this before even analyzing array with for loop.
     if (array == null || array.length == 0) {
         return false;
     }
 
-    if (Arrays.toString(array).contains(element)) {
-        return true;
-    } else {
-        return false;
+    // Initialize boolean variable
+    boolean found = true;
+
+
+    // loop through each element of array
+    // If the String[] array contains the exact search String, return true.
+    // If the String[] array does not contain the exact search String, return false.
+    for ( int element = 0 ; element < array.length ; element++ ) {
+        if (array[element].equals(searchString)) {
+            found = true;
+            break; // Break as soon as String is found.
+                    //Does not continue to look for String, once found.
+        } else found = false;
+
     }
 
-
-
-
-
-
-//    } else if (Arrays.toString(array).isEmpty() || Arrays.toString(array).isBlank()) {
-//        return false;
-//    } else {
-//        return false;
-//    }
+    // Method returns boolean value.
+    return found;
 
 }
 
