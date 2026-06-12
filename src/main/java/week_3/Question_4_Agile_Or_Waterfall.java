@@ -67,9 +67,6 @@ public class Question_4_Agile_Or_Waterfall {
 
     }
 
-
-
-
     // public static agileOrWaterfall method.
     // the 6 parameters in the same order given as the calling method.
     // method returns a String - one of the three Strings AGILE, WATERFALL or EITHER.
